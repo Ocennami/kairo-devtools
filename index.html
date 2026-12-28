@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Kairo · Backend calculators</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6ee;color:#0b332d;font:17px/1.55 system-ui,sans-serif}
+main{width:min(92%,1040px);margin:5vh auto}
+header,footer,#tabs{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{justify-content:space-between;border-bottom:1px solid #adc2b9;padding-bottom:16px;font:700 14px monospace;letter-spacing:1.3px}
+header b{font:800 24px system-ui;letter-spacing:-1px}
+h1,h2{letter-spacing:-.04em;line-height:1.12}
+h1{font-size:clamp(36px,5vw,64px);margin:38px 0 24px}
+button,input{color:inherit;font:inherit;border:1px solid #93aba3;border-radius:9px;padding:10px 14px;background:white}
+button{cursor:pointer;font-weight:600;font-size:15px}
+button[aria-pressed=true],button:hover{background:#133e36;color:#dcffa6}
+:focus-visible{outline:3px solid #268677;outline-offset:3px}
+article{display:grid;grid-template-columns:1fr 1fr;border:1px solid #bfd1c9;border-radius:20px;background:#fff;margin:22px 0;overflow:hidden}
+section,aside{padding:clamp(22px,3vw,40px);min-width:0}
+h2{margin:0}
+#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:14px;margin:25px 0}
+label{font-size:14px;font-weight:600}
+input{margin-top:5px;display:block;width:100%;font:18px monospace}
+aside{background:#0b332d;color:#bee0d5;overflow-wrap:anywhere}
+small{font:700 14px monospace;letter-spacing:2px}
+strong{display:block;color:#dbff9c;font-size:clamp(26px,3vw,40px);letter-spacing:-1px;line-height:1.22;margin:26px 0}
+aside p{border-top:1px solid #456961;padding-top:15px;font:16px/1.5 monospace}
+footer{font-size:15px;padding-bottom:30px}
+a{color:#076555;text-underline-offset:4px}
+@media(max-width:740px){article{grid-template-columns:1fr}}
+</style>
+<script defer src="tools.js"></script>
+</head>
+<body><main>
+<header><b>Kairo / DevTools</b>OFFLINE · 05 TOOLS</header>
+<h1>Backend calculators</h1>
+<nav id="tabs" aria-label="Calculators"></nav>
+<article>
+<section><h2 id="title"></h2><p id="help"></p><div id="fields"></div><button id="reset">Reset example</button></section>
+<aside><small>LIVE RESULT</small><div id="output" aria-live="polite"></div><noscript>Enable JavaScript for local calculations.</noscript></aside>
+</article>
+<footer>Try 12 interview questions online
+<a href="https://kairo-developer-tools.pages.dev/backend-interview/">English</a>
+<a lang="vi" href="https://kairo-developer-tools.pages.dev/phong-van-backend/">Tiếng Việt</a></footer>
+</main></body></html>

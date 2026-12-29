@@ -2,6 +2,37 @@
 
 Five small backend calculators you can run offline. Try changing the host port of a Docker service from 8088 to 9090. Which address changes for a worker on the same network?
 
+## Three debugging questions
+
+<details>
+<summary>1. The worker uses web:80. The host changes to 9090. What needs a new URL?</summary>
+
+Only the host caller changes to `localhost:9090`. The peer still calls `web:80` on the shared Compose network. In **Docker ports**, change just the host port and compare all three addresses.
+
+</details>
+
+<details>
+<summary>2. Two parallel calls take 320 ms and 200 ms. You cut 220 ms from the slower one. How much faster is the response?</summary>
+
+You save **120 ms**. After the change, the 200 ms branch finishes last. With 40 ms each for setup and rendering, total latency falls from 400 to 280 ms. Try entering 100 for A in **HTTP latency**.
+
+</details>
+
+<details>
+<summary>3. Free space doubles from 1 to 2 MiB. You still have 45 free inodes. How many more 4 KiB files can you create?</summary>
+
+**Zero additional files** compared with the first limit. The estimated capacity stays at 45 files. Each new file consumes an inode. In **Linux inodes**, set free inodes to 600 to see the byte limit take over.
+
+</details>
+
+## Practice online
+
+[12 free backend interview questions](https://kairo-developer-tools.pages.dev/backend-interview/#github) · [Luyện phỏng vấn backend bằng tiếng Việt](https://kairo-developer-tools.pages.dev/phong-van-backend/#github) · [Interactive labs](https://kairo-developer-tools.pages.dev/)
+
+The practice page includes a printable review and a free Markdown worksheet with explanations. The GitHub link label separates referrals to the optional bundle. Your score and answers stay in the browser.
+
+## Run offline
+
 **Download the ZIP from Code, extract it and open `index.html` in a browser.** Keep `tools.js` beside it. The calculators use no dependencies, network requests, analytics or persistent storage. The practice links below open a separate website.
 
 | Tool | Example | Expected result |
@@ -11,10 +42,6 @@ Five small backend calculators you can run offline. Try changing the host port o
 | C++ layout | Field widths 1, 8, 2 | 24 bytes including 13 bytes of padding. Order 8, 2, 1 needs 16 bytes. |
 | Linux inodes | 1 MiB free, 45 free inodes, 4 KiB allocated per file | At most 45 new files under these assumptions. |
 | SQL index prefix | Equality on shop, descending sort on day | `(shop, day)` matches both. `(shop, id, day)` matches the leading equality only. |
-
-## Practice online
-
-[12 free backend interview questions](https://kairo-developer-tools.pages.dev/backend-interview/) · [Luyện phỏng vấn backend bằng tiếng Việt](https://kairo-developer-tools.pages.dev/phong-van-backend/) · [Interactive labs](https://kairo-developer-tools.pages.dev/)
 
 ## Use the functions
 

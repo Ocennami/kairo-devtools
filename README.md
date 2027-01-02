@@ -2,6 +2,14 @@
 
 Five small backend calculators you can run offline. Try changing the host port of a Docker service from 8088 to 9090. Which address changes for a worker on the same network?
 
+## On call at 03:17
+
+**Checkout p95 is 4.8 seconds.** CPU is at 23%, all 40 database connections are busy, and 1,240 requests are waiting. What would you check before increasing the pool size?
+
+[Investigate the incident in English](https://kairo-developer-tools.pages.dev/backend-incident-simulator/#pool) · [Xử lý sự cố bằng tiếng Việt](https://kairo-developer-tools.pages.dev/mo-phong-su-co-backend/#pool)
+
+Try one of five free simulations in your browser. Inspect the evidence, choose a fix and check whether the service recovers. No login or installation required.
+
 ## Three debugging questions
 
 <details>
@@ -33,7 +41,7 @@ The practice page includes a printable review and a free Markdown worksheet with
 
 ## Run offline
 
-**Download the ZIP from Code, extract it and open `index.html` in a browser.** Keep `tools.js` beside it. The calculators use no dependencies, network requests, analytics or persistent storage. The practice links below open a separate website.
+**Download the ZIP from Code, extract it and open `index.html` in a browser.** Keep `tools.js` beside it. The calculators use no dependencies, network requests, analytics or persistent storage. The online exercises open a separate website.
 
 | Tool | Example | Expected result |
 | --- | --- | --- |
